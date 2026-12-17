@@ -1,0 +1,53 @@
+# BENCH AI CODING AGENT SKILL
+## PROPRIETARY SOFTWARE LICENSE
+
+**Copyright © 2026 Ahar Developers. All Rights Reserved.**
+
+This license governs the use, copying, modification, and distribution of the Bench AI Coding Agent Skill ("the Skill"), developed and owned by Ahar Developers.
+
+### 1. Ownership
+The Bench AI Coding Agent Skill, including its source files, instructions, configurations, documentation, workflows, and associated materials, is the intellectual property of Ahar Developers, unless otherwise stated.
+
+### 2. Permitted Use
+Users are granted a limited, non-exclusive, non-transferable license to:
+- Install and use the Skill for personal or internal development purposes.
+- Use the Skill to assist with software development and coding tasks.
+- Integrate its functionality into their permitted development workflows.
+
+### 3. Restrictions
+Without prior written permission from Ahar Developers, users may NOT:
+- Redistribute, resell, sublicense, or commercially republish the Skill itself.
+- Claim ownership or authorship of the original Skill.
+- Remove or modify copyright notices and ownership information.
+- Publish modified or unmodified copies as their own original product.
+- Use the Skill or its materials to create a competing product for redistribution.
+
+### 4. Modifications
+Users may customize the Skill for their own personal or internal use. Such modifications do not transfer ownership of the original Skill or its intellectual property.
+
+### 5. Distribution
+Any public distribution, commercial licensing, repackaging, or redistribution of the Skill requires explicit written authorization from Ahar Developers.
+
+### 6. Disclaimer of Warranty
+The Skill is provided "AS IS", without warranties of any kind, express or implied. Ahar Developers does not guarantee that the Skill will be error-free, uninterrupted, or suitable for every development environment.
+
+### 7. Limitation of Liability
+Ahar Developers shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use the Skill, to the extent permitted by applicable law.
+
+### 8. Termination
+This license automatically terminates if a user violates its terms. Upon termination, the user must stop using and distributing the Skill.
+
+### 9. License Changes
+Ahar Developers reserves the right to update or modify this license at any time. Continued use of the Skill after an updated license takes effect constitutes acceptance of the revised terms.
+
+### 10. Contact and Permissions
+For commercial licensing, redistribution permissions, or other licensing inquiries, contact Ahar Developers through its official communication channels.
+
+---
+
+**LICENSE HOLDER:** Ahar Developers  
+**PRODUCT:** Bench AI Coding Agent Skill  
+**LICENSE TYPE:** Proprietary License  
+**YEAR:** 2026
+
+**Copyright © 2026 Ahar Developers. All Rights Reserved.**
